@@ -1,0 +1,7 @@
+q3/train.csv
+__pycache__/
+*.pyc
+.venv/
+outputs/
+~$*
+

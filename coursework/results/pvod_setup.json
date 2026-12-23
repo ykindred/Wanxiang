@@ -1,0 +1,29 @@
+{
+  "boundaries": {
+    "train_end": "2019-04-08T19:30:00",
+    "validation_start": "2019-04-08T19:45:00",
+    "validation_end": "2019-05-11T17:30:00",
+    "test_start": "2019-05-11T17:45:00",
+    "test_end": "2019-06-13T15:45:00"
+  },
+  "inner_windows": 91,
+  "beta_validation": 4.824109320260452,
+  "beta_test": 4.788225989343078,
+  "threshold": 64.57864583333334,
+  "typical": {
+    "origin": "2019-05-13 17:30:00",
+    "scenario": "changed",
+    "change": 80.53635416666667,
+    "SeasonalNaive": 0.62585446875,
+    "AutoRidge": 0.33891421217107104,
+    "IrradianceRidge": 0.3127692027532762
+  },
+  "difficult": {
+    "origin": "2019-05-12 17:30:00",
+    "scenario": "changed",
+    "change": 202.4025,
+    "SeasonalNaive": 0.8485106979166668,
+    "AutoRidge": 0.5232778017265504,
+    "IrradianceRidge": 0.11609510521805022
+  }
+}

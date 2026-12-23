@@ -1,3 +1,11 @@
+## 《随机过程》期末作业
+
+蓝浩（2452057）　次日光伏功率预测与误差分析
+
+[作业目录与运行说明](coursework/)　[实验报告 PDF](coursework/实验报告.pdf)　[Markdown 报告](coursework/实验报告.md)　[课堂汇报](coursework/课堂汇报.pptx)　[第三题算法](coursework/q3/solution.py)
+
+---
+
 [中文](README.md) | [English](README.en.md)
 
 <div align="center">

@@ -1,0 +1,4 @@
+q3/run.py -text
+q3/baseline.py -text
+*.csv text eol=lf
+
